@@ -8,8 +8,7 @@
 5. [Demo 2: Advanced Cloud Run Job with IAM and Storage](#demo-2)
 6. [Scheduling Jobs](#scheduling)
 7. [gcloud Commands Reference](#gcloud-commands)
-9. [Troubleshooting](#troubleshooting)
-10. [GACE Exam Preparation](#exam-preparation)
+
 
 ---
 
