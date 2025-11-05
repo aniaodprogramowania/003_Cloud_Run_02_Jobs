@@ -1,17 +1,5 @@
 # Google Cloud Run Jobs - Practical Guide with GACE Certification Preparation
 
-## Table of Contents
-1. [Introduction to Cloud Run Jobs](#introduction)
-2. [Cloud Run Jobs vs Services](#jobs-vs-services)
-3. [Cloud Run Jobs in GACE Certification](#gace-context)
-4. [Demo 1: Basic Cloud Run Job](#demo-1)
-5. [Demo 2: Advanced Cloud Run Job with IAM and Storage](#demo-2)
-6. [Scheduling Jobs](#scheduling)
-7. [gcloud Commands Reference](#gcloud-commands)
-
-
----
-
 ## Introduction to Cloud Run Jobs {#introduction}
 
 ### What are Cloud Run Jobs?
